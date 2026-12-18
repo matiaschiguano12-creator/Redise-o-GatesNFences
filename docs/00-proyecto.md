@@ -2,17 +2,21 @@
 
 ## Nombre de la aplicación
 
-TODO: el nombre que aparece en su Figma.
+Gates N Fences - Rediseño de la página web.
 
 ## El problema
 
-TODO: en dos o tres frases, qué intenta hacer el usuario, dónde lo hace hoy y qué le cuesta. Es la "puerta de Norman" que eligieron en el Progreso 1.
+Los usuarios de Gates N Fences necesitan encontrar puertas, cercas y sistemas de automatización de manera rápida y sencilla. Aunque el prototipo presenta una interfaz más organizada que la página original, las encuestas y pruebas de usabilidad mostraron que algunos usuarios tienen dificultades para diferenciar los productos y decidir cuál se adapta mejor a sus necesidades.
+
+Además, el idioma inglés representa una dificultad para ciertos usuarios, lo que puede afectar la comprensión de la información y aumentar el tiempo de búsqueda.
 
 ## La interfaz original
 
-- **Qué es:** TODO: sitio, app o máquina, con su enlace si existe.
-- **Tarea principal que evaluamos:** TODO: la tarea de las pruebas del P2 (por ejemplo, "reservar un cubículo para hoy").
-- **Captura:** TODO: subir a `docs/figma/original.png` y enlazarla aquí: `![Interfaz original](figma/original.png)`
+1. Sitio web de Gates N Fences, empresa dedicada a la venta de puertas, cercas y sistemas de automatización.
+
+2. Encontrar una puerta automática y localizar la opción para solicitar una cotización en menos de un minuto, sin ayuda.
+
+3. Sitio original: https://www.gatesnfences.com/ ![alt text](image.png)
 
 ## Qué significa "funcionando" en este proyecto
 
@@ -26,4 +30,8 @@ Los cinco puntos del Progreso 3 (no se cambian):
 
 ## Fuera de alcance
 
-TODO: lo que deciden no construir (por ejemplo, inicio de sesión real o pagos), para que el agente no lo agregue.
+El proyecto se centrará en mejorar la navegación, la presentación de productos y la facilidad para solicitar cotizaciones.
+
+No se implementarán pagos en línea, cuentas de usuario, seguimiento de pedidos ni modelos 3D interactivos de los productos.
+
+Estas funcionalidades quedan fuera del alcance de los cuatro sprints, ya que se priorizarán las mejoras identificadas mediante encuestas, entrevistas y pruebas de usabilidad.

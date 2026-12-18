@@ -1,15 +1,26 @@
 # 03. Prototipo de Figma
 
-- **Enlace al archivo de Figma** (con permiso de vista): TODO
+- **Enlace al archivo de Figma** (con permiso de vista): https://sebastianborito.github.io/rediseno-gates-n-fences/
 - **Flujo principal** (en orden): TODO: pantalla 1 → pantalla 2 → pantalla 3
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+![alt text](image-4.png)
+
+![alt text](image-5.png)
 
 ## Pantallas
 
-Por cada pantalla del flujo principal: una captura en `docs/figma/` (en Figma: seleccionar el marco → Export → PNG) y sus textos exactos. El agente usa estos textos tal cual.
+![alt text](<Untitled (1).png>)
 
+
+//NOSE Q HACER DE AQUI PARA ADELANTE
 ### Pantalla 1: TODO nombre
 
-![TODO nombre](figma/TODO.png)
 
 - **Para qué sirve:** TODO
 - **Textos exactos** (títulos, botones, etiquetas, mensajes): TODO
